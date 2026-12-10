@@ -24,3 +24,4 @@
 ...     move_disks(n, 0, 1, 2)
 ... 
 ...     return "\n".join(moves)
+        print(hanoi_solver(3))
